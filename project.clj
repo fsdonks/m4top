@@ -1,11 +1,12 @@
-(defproject m4top "4.2.25-SNAPSHOT"
+(defproject m4top "4.2.26-SNAPSHOT"
   :description "Top level artifact for M4 app."
   :url "http://example.com/FIXME"
   :license {:name "EPL-2.0 OR GPL-2.0-or-later WITH Classpath-exception-2.0"
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :exclusions [org.clojure/clojurescript
                com.google.javascript/closure-compiler-unshaded]
-  :dependencies [[org.clojure/clojure "1.12.0"]
+  :dependencies [[nightlight/lein-nightlight "RELEASE"]
+                 [org.clojure/clojure "1.12.0"]
                  [marathon  "4.2.20-SNAPSHOT"
                   :exclusions [com.cnuernber/ham-fisted com.taoensso/nippy org.clojure/data.csv
                                commons-codec
@@ -19,11 +20,11 @@
                                #_org.clojure/data.codec]]
                  [eigenhombre/splasher "0.0.2"] ;;splash screen lib
                  ;;taa
-                 [taa "0.0.26-SNAPSHOT"
+                 [taa "0.0.27-SNAPSHOT"
                   :exclusions [commons-codec]]
                  [com.taoensso/nippy "2.15.3" :exclusions [com.taoensso/encore com.taoensso/truss]]
                  [babashka/process "0.5.22"]
-                 [taapost "0.1.4-SNAPSHOT"
+                 [taapost "0.1.5-SNAPSHOT"
                   :exclusions [jfree/jfreechart jfree/jfreechart com.taoensso/nippy
                                commons-codec]]
                  ;;these were tacked on due to taapost, we can look at cleaning this up

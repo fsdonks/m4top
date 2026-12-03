@@ -48,7 +48,7 @@
   post-processed-run-with-samples
   requirements-analysis])
 
-(def m4top-version "4.2.25")
+(def m4top-version "4.2.26")
 
 ;;retained gui utils..
 (def  path-history   (atom [(System/getProperty "user.dir")]))
