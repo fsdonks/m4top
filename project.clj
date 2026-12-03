@@ -5,7 +5,7 @@
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :exclusions [org.clojure/clojurescript
                com.google.javascript/closure-compiler-unshaded]
-  :dependencies [[nightlight/lein-nightlight "RELEASE"]
+  :dependencies [;[nightlight/lein-nightlight "RELEASE"] ;;WIP
                  [org.clojure/clojure "1.12.0"]
                  [marathon  "4.2.20-SNAPSHOT"
                   :exclusions [com.cnuernber/ham-fisted com.taoensso/nippy org.clojure/data.csv
