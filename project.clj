@@ -1,4 +1,4 @@
-(defproject m4top "4.2.26-SNAPSHOT"
+(defproject m4top "4.2.27-SNAPSHOT"
   :description "Top level artifact for M4 app."
   :url "http://example.com/FIXME"
   :license {:name "EPL-2.0 OR GPL-2.0-or-later WITH Classpath-exception-2.0"
@@ -20,7 +20,7 @@
                                #_org.clojure/data.codec]]
                  [eigenhombre/splasher "0.0.2"] ;;splash screen lib
                  ;;taa
-                 [taa "0.0.27-SNAPSHOT"
+                 [taa "0.0.28-SNAPSHOT"
                   :exclusions [commons-codec]]
                  [com.taoensso/nippy "2.15.3" :exclusions [com.taoensso/encore com.taoensso/truss]]
                  [babashka/process "0.5.22"]
